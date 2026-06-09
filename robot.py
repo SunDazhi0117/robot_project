@@ -4,7 +4,7 @@ class Robot:
         self.battery=battery
     
     def move(self):
-        self.battery-=10
+        self.battery-=9999
     
     def info(self):
         print("name:", self.name)
